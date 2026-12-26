@@ -5,19 +5,19 @@ Driver Drowsiness Detection System
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/release/python-390/)
 
-A modernized, high-performance driver drowsiness detection system using **MediaPipe** and **Streamlit**.
+A computer-vision prototype for detecting indicators of driver fatigue using **MediaPipe** and **Streamlit**. Intended for research and demonstration, not as a safety-critical driving aid.
 
 Features
 --------
-- **Accurate Tracking**: Uses MediaPipe Face Mesh for sub-pixel ocular and oral tracking.
+- **Facial Landmark Tracking**: Uses MediaPipe Face Mesh for ocular and oral landmark estimation.
 - **Robust Metrics**:
     - **EAR (Eye Aspect Ratio)**: For optimized blink and sustained closure detection.
     - **MAR (Mouth Aspect Ratio)**: For early-onset fatigue detection via yawning analysis.
-    - **Head Pitch Estimation**: Detects "head slumping" forward, a critical indicator of deep sleep.
-- **Enterprise-Grade Architecture**: Modular Python structure with comprehensive docstrings.
+    - **Head Pitch Estimation**: Estimates forward head tilt, a possible fatigue indicator.
+- **Modular Architecture**: Modular Python structure with comprehensive docstrings.
 - **Real-time Dashboard**: Streamlit interface with live telemetry and historical trend analysis.
 - **Containerized**: Full Docker support for platform-agnostic deployment.
-- **Verified**: Integrated unit test suite for algorithmic validation.
+- **Validation**: Includes a unit test suite for algorithmic checks; real-world detection accuracy has not been established here.
 
 Tech Stack
 ----------
