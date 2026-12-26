@@ -65,7 +65,6 @@ class DrowsinessDetector:
         """
         # Simplified pitch estimation based on nose and chin relative position
         nose_tip = landmarks[1]
-        chin = landmarks[152]
         
         # Relative vertical distance normalized by facial size
         face_top = landmarks[10].y
