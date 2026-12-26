@@ -1,7 +1,5 @@
 import streamlit as st
 import cv2
-import numpy as np
-import pandas as pd
 import plotly.graph_objects as go
 from src.detector import DrowsinessDetector
 from src.alerts import AlertSystem, ScoringSystem
