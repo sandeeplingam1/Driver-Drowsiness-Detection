@@ -3,7 +3,7 @@ Driver Drowsiness Detection System
 
 [![Continuous Integration](https://github.com/sandeeplingam1/Driver-Drowsiness-Detection/actions/workflows/ci.yml/badge.svg)](https://github.com/sandeeplingam1/Driver-Drowsiness-Detection/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/release/python-390/)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
 
 A computer-vision prototype for detecting indicators of driver fatigue using **MediaPipe** and **Streamlit**. Intended for research and demonstration, not as a safety-critical driving aid.
 
@@ -21,7 +21,7 @@ Features
 
 Tech Stack
 ----------
-- **Core**: Python 3.9+
+- **Core**: Python 3.11 (CI target)
 - **Vision**: MediaPipe, OpenCV
 - **UI**: Streamlit, Plotly
 - **Math**: NumPy, SciPy
@@ -39,7 +39,7 @@ Standard Installation
    git clone https://github.com/sandeeplingam1/Driver-Drowsiness-Detection
    cd Driver-Drowsiness-Detection
    ```
-2. Install dependencies:
+2. Install dependencies in a Python 3.11 environment:
    ```bash
    pip install -r requirements.txt
    ```
